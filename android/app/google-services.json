@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "894617622042",
+    "project_id": "coolie-4e938",
+    "storage_bucket": "coolie-4e938.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:894617622042:android:691ab9423991f8a5c523a3",
+        "android_client_info": {
+          "package_name": "com.example.parcel_delivery"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBgX2Er045wz3NIy5_FEg4i-IrYNjTT7L0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
